@@ -1,0 +1,2 @@
+import OeisEquivalences.A215926
+import OeisEquivalences.A017666
